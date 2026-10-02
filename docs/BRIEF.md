@@ -9,6 +9,7 @@ Sinh viên năm cuối chuẩn bị ứng tuyển thường có CV không khớp
 ## b. Giải pháp
 AI agent phân tích khoảng cách (gap) giữa CV và JD mục tiêu, đưa ra gợi ý tối ưu CV dựa trên kinh nghiệm thật của sinh viên (không bịa/thổi phồng), tổ chức mock interview nhiều vòng theo rubric STAR, chấm điểm và theo dõi tiến bộ qua thời gian. Giá trị khác biệt so với việc SV tự dùng ChatGPT: theo dõi xuyên phiên (tracking), rubric chấm điểm nhất quán có lịch sử, và dữ liệu JD/ATS được curate riêng (RAG).
 
+
 ## c. Đối tượng dùng
 - **Sinh viên** (người dùng chính): tải CV, chọn vị trí ứng tuyển, nhận gợi ý tối ưu, luyện phỏng vấn.
 - **Cố vấn hướng nghiệp** (vai trò giám sát): xem báo cáo tiến bộ của SV được phân công, không truy cập toàn bộ SV.
